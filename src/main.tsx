@@ -4,4 +4,14 @@
   import "./index.css";
 
   createRoot(document.getElementById("root")!).render(<App />);
+
+  /*
+  this project belongs to
+
+  
+  #chandni-chowk-ki-chaandni
+  #jharkhand-baddie
+  #noni
+  
+  */
   
